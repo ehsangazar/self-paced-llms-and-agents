@@ -48,7 +48,7 @@ checks.push({
 });
 
 // 5 · The model, so a typo surfaces now rather than mid-lesson.
-const model = process.env.LLM_MODEL ?? "openai/gpt-4o-mini (default)";
+const model = process.env.LLM_MODEL ?? "openai/gpt-6-luna (default)";
 checks.push({ name: "Model", ok: true, detail: model });
 
 let failures = 0;
